@@ -10,7 +10,7 @@ gem "bigdecimal", "4.0.1"
 gem "logger"
 gem "rake", "~> 13.0"
 gem "rspec", "~> 3.13"
-gem "rubocop", "~> 1.70", require: false
+gem "rubocop", "~> 1.92", require: false
 gem "rubocop-rake", require: false
 gem "rubocop-rspec", require: false
 gem "webmock", "~> 3.23"
