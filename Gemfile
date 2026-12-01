@@ -13,7 +13,7 @@ gem "rspec", "~> 3.13"
 gem "rubocop", "~> 1.70", require: false
 gem "rubocop-rake", require: false
 gem "rubocop-rspec", require: false
-gem "webmock", "~> 3.23"
+gem "webmock", "~> 3.40"
 
 # API documentation (`bundle exec yard`); pure Ruby, so Windows needs no compiler.
 gem "kramdown", require: false
